@@ -24,6 +24,12 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    # controller-runtime decides the k8s.io minor version: raising these alone
+    # breaks the build until it releases support for that minor.
+    ignore:
+      - dependency-name: "k8s.io/*"
+        update-types:
+          - version-update:semver-minor
     groups:
       go-minor:
         update-types:
