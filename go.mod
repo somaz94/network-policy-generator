@@ -3,8 +3,8 @@ module github.com/somaz94/network-policy-generator
 go 1.27.0
 
 require (
-	github.com/onsi/ginkgo/v2 v2.40.3
-	github.com/onsi/gomega v1.47.2
+	github.com/onsi/ginkgo/v2 v2.40.4
+	github.com/onsi/gomega v1.47.5
 	github.com/prometheus/client_golang v1.25.0
 	github.com/stretchr/testify v1.12.1
 	k8s.io/api v0.37.4
